@@ -13,4 +13,3 @@ User-agent: MJ12bot
 Crawl-delay: 30
 
 Sitemap: https://hanryul32.github.io/promo/sitemap.xml
-Sitemap: https://hanryul32.github.io/promo/feed.xml
