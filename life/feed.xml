@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>韓律 Han Ryul｜台北質感生活與聰明省錢筆記</title>
+    <title>韓律 Han Ryul｜購買前 90 秒決策指南與聰明省錢筆記</title>
     <link>https://hanryul32.github.io/promo/life/</link>
-    <description>30歲台北都會質感生活與理性消費筆記：精選酷澎火箭速配、ShopBack 現金回饋、日韓旅遊 eSIM、日常營養補給與居家選物比較清單。</description>
+    <description>30歲台北都會質感生活與理性消費指南：日韓 eSIM 48 小時檢查表、ShopBack 8p7aG1 不漏追蹤攻略、奕心生醫 ichannel26100 滿千折百確認與日常補貨單位成本公式。</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 26 Nov 2026 22:40:00 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:45:00 +0800</lastBuildDate>
     <copyright>© 2026 韓律 Han Ryul</copyright>
     <image>
       <url>https://hanryul32.github.io/promo/life/avatar.png</url>
@@ -14,54 +14,54 @@
     </image>
     <atom:link href="https://hanryul32.github.io/promo/life/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>2026 台北上班族補貨省錢術：酷澎火箭速配與台灣樂天疊加攻略</title>
-      <link>https://hanryul32.github.io/promo/life/shopping/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=shopping-2026-11</link>
-      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/shopping/#coupang-2026-11</guid>
-      <pubDate>Thu, 26 Nov 2026 22:30:00 +0800</pubDate>
-      <description>下班懶得扛衛生紙與日用品？整理酷澎 Coupang 火箭速配、台灣樂天市場點數疊加、i3Fresh 生鮮備餐與 HOLA 質感家居比較重點，結帳前先核對免運與優惠門檻不買貴。</description>
+      <title>2026 日本韓國 eSIM 怎麼選：出發前 48 小時免換卡 4 項檢查表（World eSIM / Airalo）</title>
+      <link>https://hanryul32.github.io/promo/life/esim/japan-korea/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=esim-p0</link>
+      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/esim/japan-korea/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:40:00 +0800</pubDate>
+      <description>出國前必對照：手機 *#06# 確認 EID、保留原門號收刷卡簡訊、熱點分享規範與起飛日緩衝計算。</description>
       <enclosure url="https://hanryul32.github.io/promo/life/avatar.png" length="2475140" type="image/png"/>
-      <category>網購優惠</category>
-      <category>質感生活</category>
+      <category>日本eSIM</category>
+      <category>韓國eSIM</category>
     </item>
     <item>
-      <title>11/27–11/30 黑五攻略：ShopBack 邀請碼 8p7aG1 新戶 $100＋酷澎賺 $200 抽 $5,555</title>
-      <link>https://hanryul32.github.io/promo/life/shopping/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=shopback-bfcm-2026-11</link>
-      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/shopping/#shopback-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 02:30:00 +0800</pubDate>
-      <description>黑五購物節四大類別（旅遊/保健/時尚/美妝）下兩單滿 $1,000 抽 $5,555、酷澎新戶無低消賺 $200、Olive Young 首購賺 $120，輸入邀請碼 8p7aG1 再領 $100（依官網活動規則為準）。</description>
+      <title>奕心生醫優惠碼 ichannel26100：滿千折百怎麼用、適合誰、結帳前 4 步驟確認</title>
+      <link>https://hanryul32.github.io/promo/life/coupon/yixin-ichannel26100/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=yixin-p0</link>
+      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/coupon/yixin-ichannel26100/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:35:00 +0800</pubDate>
+      <description>結帳前 90 秒快速核對滿 1,000 折 100 優惠碼使用順序、折抵後免運門檻，以及什麼情況不建議硬湊單。</description>
       <enclosure url="https://hanryul32.github.io/promo/life/avatar.png" length="2475140" type="image/png"/>
-      <category>黑五優惠</category>
+      <category>優惠碼整理</category>
+      <category>理性選購</category>
+    </item>
+    <item>
+      <title>ShopBack 邀請碼 8p7aG1 攻略：新戶 $100 任務條件與不漏追蹤 4 步驟</title>
+      <link>https://hanryul32.github.io/promo/life/cashback/shopback-8p7aG1/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=shopback-p0</link>
+      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/cashback/shopback-8p7aG1/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:30:00 +0800</pubDate>
+      <description>整理 11/30 止黑五任務（酷澎新戶無低消 $200 等）與如何關閉外掛避免漏追蹤的實操檢核表。</description>
+      <enclosure url="https://hanryul32.github.io/promo/life/avatar.png" length="2475140" type="image/png"/>
       <category>現金回饋</category>
+      <category>ShopBack</category>
     </item>
     <item>
-      <title>2026 日韓自由行免換卡上網比較：Airalo 與 World eSIM 挑選清單</title>
-      <link>https://hanryul32.github.io/promo/life/travel/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=travel-2026-11</link>
-      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/travel/#esim-2026-11</guid>
-      <pubDate>Thu, 26 Nov 2026 22:10:00 +0800</pubDate>
-      <description>不用機場排隊租 WiFi 機也不怕弄丟台灣 SIM 卡！整理 Airalo 全球 eSIM 與 World eSIM 方案挑選 3 大標準，保留原門號收刷卡簡訊、落地即連線。</description>
+      <title>達摩本草 DamoKampo 選購前 90 秒檢查表：成分標示與每日單位成本換算</title>
+      <link>https://hanryul32.github.io/promo/life/coupon/damo-bencao/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=damo-p1</link>
+      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/coupon/damo-bencao/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:25:00 +0800</pubDate>
+      <description>先看全成分與單日建議份數，再用實付總價換算每日單價，不為多入折扣囤到過期。</description>
       <enclosure url="https://hanryul32.github.io/promo/life/avatar.png" length="2475140" type="image/png"/>
-      <category>旅遊上網</category>
-      <category>eSIM比較</category>
-    </item>
-    <item>
-      <title>30歲上班族日常營養補給筆記：奕心生醫優惠碼 ichannel26100 與統一生機選購標準</title>
-      <link>https://hanryul32.github.io/promo/life/health/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=health-2026-11</link>
-      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/health/#wellness-2026-11</guid>
-      <pubDate>Thu, 26 Nov 2026 22:00:00 +0800</pubDate>
-      <description>外食族與久坐上班族挑選日常補給與有機輕食的 3 個理性標準：成分透明度、每日單價換算與專屬優惠碼（奕心生醫結帳輸入 ichannel26100）。本整理僅供日常資訊參考，不取代專業醫療建議。</description>
-      <enclosure url="https://hanryul32.github.io/promo/life/avatar.png" length="2475140" type="image/png"/>
+      <category>成分檢查</category>
       <category>日常補給</category>
-      <category>有機輕食</category>
     </item>
     <item>
-      <title>2026 日常消費與網購回饋卡整理：30歲上班族極簡雙卡精算邏輯</title>
-      <link>https://hanryul32.github.io/promo/life/credit-cards/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=cards-2026-11</link>
-      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/credit-cards/#cards-2026-11</guid>
-      <pubDate>Thu, 26 Nov 2026 21:50:00 +0800</pubDate>
-      <description>整理行動支付、網購與海外旅遊信用卡回饋門檻與上限比較重點。謹慎理財信用無價，實際權益依各銀行官網最新公告為準。</description>
+      <title>2026 居家日常補貨單位成本計算表：酷澎 / momo / 樂天 / 統一生機 / i3Fresh</title>
+      <link>https://hanryul32.github.io/promo/life/daily-supply/unit-price/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=supply-p1</link>
+      <guid isPermaLink="true">https://hanryul32.github.io/promo/life/daily-supply/unit-price/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:20:00 +0800</pubDate>
+      <description>別再只看表面最低價！套用含運費單位成本公式＋24小時冷靜購物車規則，篩出真正省錢的生活補給通路。</description>
       <enclosure url="https://hanryul32.github.io/promo/life/avatar.png" length="2475140" type="image/png"/>
-      <category>信用卡比較</category>
-      <category>聰明消費</category>
+      <category>網購比價</category>
+      <category>省錢公式</category>
     </item>
   </channel>
 </rss>
