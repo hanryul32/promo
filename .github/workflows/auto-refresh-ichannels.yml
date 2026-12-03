@@ -1,8 +1,7 @@
 name: Auto Refresh iChannels Links
 
 on:
-  schedule:
-    - cron: "25 2 * * *"
+  # schedule disabled 2026-12-03: daily GETs to tracking short links may count as clicks (see HANDOFF CHANGELOG to restore)
   workflow_dispatch:
 
 permissions:
